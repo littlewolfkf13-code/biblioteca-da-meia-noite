@@ -1,27 +1,31 @@
-# Biblioteca da Meia-Noite — PWA inicial
+BIBLIOTECA DA MEIA-NOITE 2.0 — PROTÓTIPO PWA
 
-## O que já funciona nesta versão
-- Cadastro de obras em vários formatos.
-- Capa por upload de imagem ou URL.
-- Progresso e status de leitura.
-- Cronômetro com tempo real decorrido, pausa e retomada.
-- Salvamento manual de sessões com páginas/capítulos e anotações.
-- Histórico e estatísticas básicas.
-- Exportação/importação de backup JSON.
-- Manifesto PWA, ícones e service worker para instalação/offline.
+COMO PUBLICAR
+1. Faça backup dos dados da versão atual antes de substituir arquivos.
+2. Extraia este ZIP.
+3. No repositório GitHub Pages, envie/substitua index.html, manifest.webmanifest, sw.js e a pasta icons.
+4. Mantenha todos esses arquivos na raiz do repositório, com a pasta icons dentro dela.
+5. Aguarde o GitHub Pages publicar e atualize o app no Chrome. Se aparecer conteúdo antigo, feche e reabra o app após a atualização do Service Worker.
 
-## Como testar
-Abra `index.html` para testar as funções básicas. O navegador pode limitar instalação e service worker em `file://`.
-Para testar como PWA, hospede toda a pasta em um endereço HTTPS (por exemplo, um serviço de hospedagem estática) e abra o endereço no Chrome do Android.
+DADOS E PRIVACIDADE
+- Esta versão guarda dados no armazenamento local do navegador.
+- O app tenta continuar lendo os registros antigos armazenados na chave bdmn_v1.
+- Exporte um backup JSON antes de atualizar e guarde-o em local seguro.
+- Limpar os dados do navegador pode apagar registros locais.
+- Perfil nesta versão é local e não representa uma conta autenticada.
+- Login Google, Google Drive, sincronização entre dispositivos, Notion e contas multiusuário NÃO estão conectados. Precisam de backend, autenticação e configuração segura.
+- Pesquisa/importação automática de dados de obras não é universal; a interface orienta a busca externa e revisão manual.
+- Lembretes são preferências locais; notificações push em segundo plano precisam de servidor.
 
-No Samsung/Chrome: menu ⋮ → Instalar app (ou Adicionar à tela inicial).
-
-## Ainda não conectado
-Google Login/Drive, sincronização entre dispositivos e sincronização bidirecional com Notion não estão ativos. Eles exigem OAuth, backend seguro, autorização do usuário e configuração das bases do Notion. Não coloque tokens, senhas ou segredos neste projeto estático.
-
-## Próximas etapas técnicas
-1. Hospedar em HTTPS e validar instalação no Galaxy A35.
-2. Criar backend e autenticação Google.
-3. Implementar backup automático no Drive e sincronização entre dispositivos.
-4. Conectar Notion com sincronização bidirecional, IDs estáveis e resolução de conflitos.
-5. Adicionar gestão de conta e isolamento de dados antes de abrir a versão multiusuário.
+FUNCIONALIDADES IMPLEMENTADAS NO PROTÓTIPO
+- Painel inicial e metas locais.
+- Estante separada do cadastro, com pesquisa, filtros e modos grade/lista.
+- Páginas individuais com detalhes, diário, citações, galeria e histórico.
+- Cadastro por formato, com campos variáveis e plataformas editáveis por texto (inclui Comikey).
+- Status Em lançamento, último capítulo publicado/lido e duplicação independente.
+- Coleção separada da estante.
+- Leituras concluídas por ano e retrospectiva anual.
+- Cronômetro e salvamento manual de sessões.
+- Estatísticas e conquistas demonstrativas baseadas nos registros locais.
+- Perfil local com foto/capa, temas e preferências.
+- Exportação/importação JSON.
